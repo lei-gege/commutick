@@ -16,6 +16,8 @@ h1,h2{font-family:"Familjen Grotesk","Helvetica Neue",Arial,sans-serif;letter-sp
 h1{font-size:40px;margin:28px 0 6px}h2{font-size:22px;margin:36px 0 8px}
 p,li{color:var(--mute)}strong{color:var(--paper)}
 .back{text-decoration:none;font-weight:600}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{color:var(--paper)}td{color:var(--mute)}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:16px}
 </style>
 <style>html,body{margin:0}img{max-width:100%}</style>
 </head>
@@ -26,28 +28,50 @@ p,li{color:var(--mute)}strong{color:var(--paper)}
 <h1>Privacy policy</h1>
 <p>Last updated 11 December 2026</p>
 
-<p>Commutick shows live public transport times in Ireland. We collect as little as possible: there are no accounts, no ads and no tracking.</p>
+<div class="card"><p><strong>No account, no ads, no tracking.</strong> Your location is used to find your stop and is not stored. We don't sell or share your data.</p></div>
 
-<h2>Location</h2>
-<p>When you search for stops near you, or when the app works out which commute you're on, your phone's approximate location is sent to our server to look up nearby stops. It is used only to answer that request. It is not stored against you, not linked to your identity and never sold or shared.</p>
+<h2>Who we are</h2>
+<p>Commutick is made by Jitaly, an independent developer based in Ireland, who is responsible for your data under the GDPR. You can reach us at <a href="mailto:commutely.dev@gmail.com">commutely.dev@gmail.com</a>.</p>
 
-<h2>Your commutes</h2>
-<p>Your home, work and departure times are stored on your iPhone. To show times, the app asks our server for departures at specific stops and routes; those requests don't include your name or any account.</p>
+<h2>What the app sends to our server, and why</h2>
+<table>
+<tr><th>Data</th><th>Why</th><th>How long we keep it</th></tr>
+<tr><td>Your location, if you allow it, and the places you set (Home, Work, trips)</td><td>To find the stops near you and the buses that go where you're going</td><td>Not stored. Used to answer the request. On the free plan the last result for a route is kept in the server's memory for a few minutes, then discarded. It is not written to disk or to logs.</td></tr>
+<tr><td>Your IP address, which every internet request carries</td><td>To send the answer back to your device, and on the free plan to reuse a recent result</td><td>Kept in memory only, together with the result above, for a few minutes. Not logged.</td></tr>
+<tr><td>The signed subscription transaction that Apple gives the app</td><td>To check that Pro is active</td><td>Not stored. Checked on each request.</td></tr>
+<tr><td>A push token for the Lock Screen countdown or an arrival alert</td><td>To update the countdown and send the alert</td><td>Only while it's running: at most 90 minutes for the countdown and 3 hours for an alert, then deleted.</td></tr>
+</table>
+<p>The legal basis for this processing is that it's needed to provide the service you asked for.</p>
 
-<h2>Lock Screen countdown and alerts</h2>
-<p>If you start a Lock Screen countdown or an arrival alert, your device sends us a push token issued by Apple so our server can update the countdown. The token is deleted when the countdown ends.</p>
+<h2>What stays on your device</h2>
+<p>Your commutes, settings and the last times we fetched are stored in the app and its widget on your iPhone or iPad. Deleting the app deletes them.</p>
+
+<h2>Location is optional</h2>
+<p>Without location access, Commutick still works: it shows your commute based on the times you set, from the stop you choose. You can change this any time in the Settings app.</p>
 
 <h2>Subscriptions</h2>
-<p>Commutick Pro is an App Store subscription. Payments, including the free first month, are handled entirely by Apple. We never see your name, card or Apple ID. To check that a subscription is active, the app sends us the signed transaction that Apple issues for it.</p>
+<p>Commutick Pro is an auto-renewable App Store subscription. Apple handles the payment, including the free first month for new subscribers. We never see your name, card or Apple ID.</p>
 
-<h2>What we don't do</h2>
-<ul><li>No advertising or ad tracking</li><li>No analytics or third-party SDKs that profile you</li><li>No selling or sharing of data</li></ul>
+<h2>Other companies involved</h2>
+<ul>
+<li><strong>Apple</strong> handles App Store payments and push notifications. When you search for an address, the search text goes to Apple Maps. Apple's privacy policy applies to those.</li>
+<li><strong>Hetzner Online</strong> hosts our server in Germany, in the EU.</li>
+<li>We download timetables and live times from the <strong>National Transport Authority</strong> and <strong>Transport Infrastructure Ireland</strong>. We don't send them any of your data.</li>
+<li>This website is hosted by <strong>GitHub Pages</strong> and loads its fonts from <strong>Google Fonts</strong>. Like any web host, they receive your IP address when you open a page.</li>
+</ul>
+<p>The app contains no advertising, analytics or tracking code.</p>
+
+<h2>Your rights</h2>
+<p>You can ask us for a copy of your data, or to delete it, by emailing <a href="mailto:commutely.dev@gmail.com">commutely.dev@gmail.com</a>. Because we hold almost nothing that identifies you, deleting the app is usually enough. If you're unhappy with how we handle your data, you can complain to the <a href="https://www.dataprotection.ie">Data Protection Commission</a> in Ireland.</p>
+
+<h2>Children</h2>
+<p>Commutick isn't aimed at children under 13 and we don't knowingly collect their data.</p>
 
 <h2>Data sources</h2>
 <p>Transport data comes from the National Transport Authority and Transport Infrastructure Ireland under CC BY 4.0.</p>
 
-<h2>Contact</h2>
-<p>Questions or deletion requests: <strong>commutely.dev@gmail.com</strong>. Commutick is operated from Dublin, Ireland, and you have rights under the GDPR, including the right to complain to the Data Protection Commission.</p>
+<h2>Changes</h2>
+<p>If we change how we handle data, we'll update this page and the date at the top.</p>
 </main>
 
 </body>
